@@ -1,4 +1,4 @@
-## 코딩 컨벤션
+## 개발 컨벤션
 [백엔드 설계](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%A4%EA%B3%84)  
 [JS 컨벤션 / ESLint / Prettier](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/JS-%EC%BB%A8%EB%B2%A4%EC%85%98---ESLint---Prettier)
 
