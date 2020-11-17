@@ -1,6 +1,6 @@
 ### Project06-A-Slack 위키
 
-[Home](https://github.com/boostcamp-2020/IssueTracker-18/wiki)
+[Home](https://github.com/boostcamp-2020/Project06-A-Slack/wiki)
 
 📒 **Rules**
 
