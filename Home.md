@@ -4,7 +4,7 @@
 
 | 멘토 | J014  | J020  | J193  | J214  |
 | ----- | ----- | ----- | ----- | ----- |
-| 오혜성[()]() | 권순원[(grap3fruit)](https://github.com/grap3fruit)| 권현준[()]() | 조준형[()]() | 권현준[()]() |
+| 오혜성[()]() | 권순원[(grap3fruit)](https://github.com/grap3fruit)| 권현준[(rnjshippo)](https://github.com/rnjshippo) | 조준형[()]() | 한상욱[(hansanguk0222)](https://github.com/hansanguk0222) |
 
 ## 📒 Rules 
 * [그라운드룰](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
