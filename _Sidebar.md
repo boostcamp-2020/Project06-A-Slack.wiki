@@ -20,7 +20,7 @@
 
 * [회의록]()
 * [데일리 스크럼]()
-* [데일리 회고]()
+* [데일리 회고](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 
 🛠 **DevLog**
 
