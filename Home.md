@@ -15,7 +15,7 @@
 
 * [도전 과제]()
 * [기술 스택]()
-* [백로그]()
+* [백로그](https://docs.google.com/spreadsheets/d/1zHDvfPJt2xbO02fH2gyEh6_qDJeZ6w8UJEdFbDmbgQc/edit#gid=0)
 * [ERD]()
 * [API 명세]()
 
