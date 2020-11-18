@@ -15,7 +15,7 @@
 
 * [도전 과제]()
 * [기술 스택]()
-* [백로그](https://docs.google.com/spreadsheets/d/1zHDvfPJt2xbO02fH2gyEh6_qDJeZ6w8UJEdFbDmbgQc/edit#gid=0)
+* [백로그](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 * [ERD]()
 * [API 명세]()
 
