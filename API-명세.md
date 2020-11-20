@@ -1,5 +1,30 @@
 # API 전체 개요
 
+## API 양식
+---
+# [title]
+
+## request
+```jsx
+```
+
+### body
+```json=
+```
+
+## response
+```json=
+```
+### error
+```json=
+{
+    code : number,
+    message : string
+}
+```
+
+---
+
 ### 인증
 - 로그인 
     - POST /api/auth/login
@@ -105,11 +130,11 @@ GET /api/users
 ### request
 
 ```jsx
-GET /api/user/:userId
+GET /api/users/:userId
 ```
 ### response
 - status : 200
-```json
+```json=
 {
     user : {
         id: number, 
@@ -125,11 +150,11 @@ GET /api/user/:userId
 
 ### request
 ```jsx
-PATCH /api/user/:userId
+PATCH /api/users/:userId
 ```
 
 ### Body
-```json
+```json=
 {
     user : {
         image: string,
@@ -146,7 +171,7 @@ PATCH /api/user/:userId
 
 ### request
 ```jsx
-DELETE /api/user/:userId
+DELETE /api/users/:userId
 ```
 ### response
 - status: 200
@@ -159,7 +184,7 @@ DELETE /api/user/:userId
 PATCH /api/users/{userId}/last-channel
 ```
 ### body
-```json
+```json=
 { 
     channelId: number
 }
@@ -178,7 +203,7 @@ POST /api/auth/login
 ```
 
 ### body
-```json
+```json=
 {
     email: string,
     pw: string
@@ -206,7 +231,7 @@ POST /api/auth/signup
 ```
 
 ### body
-```json
+```json=
 {
     email: string,
     pw: string,
@@ -251,7 +276,7 @@ GET /api/channels
 
 ## response
 - status: 200
-```json
+```json=
 {
     channels:[
         {
@@ -276,7 +301,7 @@ POST /api/channels
 ```
  
 ### body
-```json
+```json=
 {
     name: string,
     channelType: number,
