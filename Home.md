@@ -14,7 +14,7 @@
 ## 📄 Plan
 
 * [도전 과제]()
-* [기술 스택]()
+* [기술 스택](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 * [백로그](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 * [ERD](https://dbdiagram.io/d/5fb602133a78976d7b7c881f)
 * [API 명세](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/API-%EB%AA%85%EC%84%B8)
