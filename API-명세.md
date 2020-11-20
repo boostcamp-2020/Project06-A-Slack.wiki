@@ -1,30 +1,5 @@
 # API 전체 개요
 
-## API 양식
----
-# [title]
-
-## request
-```jsx
-```
-
-### body
-```json=
-```
-
-## response
-```json=
-```
-### error
-```json=
-{
-    code : number,
-    message : string
-}
-```
-
----
-
 ### 인증
 - 로그인 
     - POST /api/auth/login
