@@ -86,7 +86,7 @@ GET /api/users
 
 ### response
 - status : 200
-```json
+```json=
 {
     users : [
         {
