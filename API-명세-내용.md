@@ -220,27 +220,7 @@ POST /api/auth/signup
 ## response
 - status: 201
 
----
-### 채널 
-- 모든 채널 조회
-    - GET /api/channels
-- 채널 추가
-    - POST /api/channels
-        - body : {채널 정보 - 채널 테이블 참고}
-- 특정 채널 정보 조회
-    - GET /api/channels/{channelId}
-- 특정 채널에 특정 유저 초대 
-    - POST /api/channels/{channelId}/invite
-        - body : {userId} 
-            -> private일 때, 내가 초대 권한이 있는가! 검증
-- 특정 채널 수정 (이름 변경) 
-    - PATCH /api/channels/{channelId}
-        - body : {title}
-            - 권한 검증
-- 특정 채널 삭제 
-    - DELETE /api/channels/{channelId}
-            - 권한 검증(이 채널의 adminId 인지)
-
+--
 
 # 모든 채널 조회
 
