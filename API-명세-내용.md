@@ -444,7 +444,7 @@ PATCH /api/threads/{threadId}
 ```
 
 ### body
-```json
+```json=
 {
     content: string
 }
