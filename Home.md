@@ -1,4 +1,4 @@
-# Project06 A Slack 위키
+# Project-06 A팀 Slack 위키
 
 ## 팀원 💁🏻‍♀️💁🏻‍♂️
 
