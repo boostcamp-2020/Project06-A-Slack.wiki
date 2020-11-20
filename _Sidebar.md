@@ -14,7 +14,7 @@
 * [기술 스택]()
 * [백로그](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 * [ERD]()
-* [API 명세]()
+* [API 명세](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/API-%EB%AA%85%EC%84%B8)
 
 ✍️ **History**
 
