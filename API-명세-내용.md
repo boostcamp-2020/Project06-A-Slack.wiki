@@ -20,12 +20,12 @@
 - 특정 유저 조회(유저 상세정보) 
     - GET /api/users/{userId}
 - 특정 유저 수정 
-    - PATCH /api/users/{userId}
+    - POST /api/users/{userId}
         - body : {수정할 유저 값}
 - 특정 유저 삭제(회원 탈퇴) 
     - DELETE /api/users/{userId}
 - 마지막 채널 갱신
-    - PATCH /api/users/{userId}/last-channel
+    - POST /api/users/{userId}/last-channel
         - body : { channelId }
 
 ### 채널 
@@ -41,7 +41,7 @@
         - body : {userId} 
             -> private일 때, 내가 초대 권한이 있는가! 검증
 - 특정 채널 수정 (이름 변경) 
-    - PATCH /api/channels/{channelId}
+    - POST /api/channels/{channelId}
         - body : {title}
             - 권한 검증
 - 특정 채널 삭제 
@@ -57,7 +57,7 @@
     - GET /api/threads/{threadId}
         - { thread : {subThreads: [], ...} }
 - 특정 쓰레드 수정
-    - PATCH api/threads/{threadId}
+    - POST api/threads/{threadId}
         - body : {업데이트한 쓰레드 정보}
         - 권한 검증
 - 특정 쓰레드 삭제
@@ -67,7 +67,7 @@
     - GET /api/threads/channels/{channelId}
         - 권한 검증
 - 특정 쓰레드에 핀 추가
-    - PATCH /api/threads/pin/{threadId}
+    - POST /api/threads/pin/{threadId}
 
 ## TODO🚨🚨
 ### 이메일 검증 API
@@ -125,7 +125,7 @@ GET /api/users/:userId
 
 ### request
 ```jsx
-PATCH /api/users/:userId
+POST /api/users/:userId
 ```
 
 ### Body
@@ -156,7 +156,7 @@ DELETE /api/users/:userId
 
 ### request
 ```jsx
-PATCH /api/users/{userId}/last-channel
+POST /api/users/{userId}/last-channel
 ```
 ### body
 ```json=
@@ -316,7 +316,7 @@ POST /api/channels/:channelId/invite
 > 🚨권한 검증🚨
 ## request
 ```jsx=
-PATCH /api/channels/:channeldId
+POST /api/channels/:channeldId
 ```
 
 ### body
@@ -351,7 +351,7 @@ DELETE /api/channels/:channelId
     - GET /api/threads/{threadId}
         - { thread : {subThreads: [], ...} }
 - 특정 쓰레드 수정
-    - PATCH api/threads/{threadId}
+    - POST api/threads/{threadId}
         - body : {업데이트한 쓰레드 정보}
         - 권한 검증
 - 특정 쓰레드 삭제
@@ -420,7 +420,7 @@ GET /api/threads/:threadId
 > 🚨권한 검증🚨
 ## request
 ```jsx
-PATCH /api/threads/{threadId}
+POST /api/threads/{threadId}
 ```
 
 ### body
@@ -481,7 +481,7 @@ GET /api/threads/channels/{channelId}
 
 ## request
 ```jsx
-PATCH /api/threads/{threadId}/pin
+POST /api/threads/{threadId}/pin
 ```
 ## response
 - status 200
