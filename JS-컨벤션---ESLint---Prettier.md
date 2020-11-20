@@ -54,26 +54,37 @@ export { a, b, c, ... }
 
 # ESlint 설정
 
-```
-'prettier/prettier': 'error', // prettier, eslint 충돌 없애는 것
-'no-var': 'warn',             // var 쓰면 warn  
-'no-unused-vars': 'warn',     // 사용되지 않은 변수들 체크
-'prefer-const': 'on',
-'no-console': 'warn',         // console에 warn
-'no-plusplus': ['error', { allowForLoopAfterthoughts: true }],   // loop 안에서만 허용
-'no-unused-expressions': 'error',    // expression이 사용되지 않은 경우
-'import/prefer-default-export': 'off',  // export default off
-'no-param-reassign': 'error',    // param 넘어온것 재할당 하는것
-'no-constant-condition': ['error', { checkLoops: false }],    // 반복문엔 되고, if문엔 안되고.
-'import/no-unresolved': 'off',     // alias 쓸때 error 띄우는것
-'class-methods-use-this': 'off',    // 클래스에 this를 안쓰면 스태틱으로 바꿔야한다? no.
-'no-restricted-globals': 'warn',
+```json=
+{
+    'react/jsx-filename-extension': [1, { extensions: ['.js', '.jsx', '.ts', '.tsx'] }],
+    'react/jsx-one-expression-per-line': 'off',
+    'prettier/prettier': 'error',
+    'no-console': 'warn',
+    'no-plusplus': ['error', { allowForLoopAfterthoughts: true }],
+    'no-unused-expressions': ['warn'],
+    'import/extensions': [
+      'error',
+      'always',
+      {
+        js: 'never',
+        jsx: 'never',
+        ts: 'never',
+        tsx: 'never',
+      },
+    ],
+    'no-constant-condition': ['error', { checkLoops: false }],
+    'no-restricted-globals': 'warn',
+    '@typescript-eslint/explicit-module-boundary-types': 'off', // 리액트 컴포넌트 리턴 값 지정안하면 뜸
+    'no-use-before-define': ['off'], // import React할 때 에러떠서 off
+    '@typescript-eslint/no-use-before-define': ['warn'],
+    'import/prefer-default-export': 'off', // 한 개만 export할때는 export default를 쓰도록 하는 옵션
+},
 ```
 
 # Prettier 설정
 
 
-```json
+```json=
 {
   "printWidth": 100,
   "tabWidth": 2,
@@ -83,7 +94,8 @@ export { a, b, c, ... }
   "semi": true,
   "useTabs": false,
   "arrowParens": "always", 
-  "endOfLine": "auto"
+  "endOfLine": "auto",
+  "parser": "typescript"
 }
 
 ```
