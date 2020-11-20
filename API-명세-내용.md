@@ -297,7 +297,7 @@ GET /api/channels/:channelId
 ```
 
 ## response
-```json
+```json=
 {
     channel : {
           id: number,
@@ -322,7 +322,7 @@ POST /api/channels/:channelId/invite
 ```
 
 ### body
-```json
+```json=
 {
     userId: string
 }
