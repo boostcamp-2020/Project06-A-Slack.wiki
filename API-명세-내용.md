@@ -304,7 +304,7 @@ POST /api/channels/:channelId/invite
 ### body
 ```json=
 {
-    userId: string
+    userId: number
 }
 ```
 
