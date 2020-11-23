@@ -67,7 +67,7 @@
     - GET /api/threads/channels/{channelId}
         - 권한 검증
 - 특정 쓰레드에 핀 추가
-    - POST /api/threads/pin/{threadId}
+    - POST /api/threads/{threadId}/pin
 
 ## TODO🚨🚨
 ### 이메일 검증 API
