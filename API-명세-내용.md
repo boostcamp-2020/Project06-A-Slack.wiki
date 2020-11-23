@@ -360,7 +360,8 @@ DELETE /api/channels/:channelId
 - 특정 채널에 속한 스레드 모두 불러오기 
     - GET /api/threads/channels/{channelId}
         - 권한 검증
-
+- 특정 쓰레드에 핀 추가
+    - POST /api/threads/{threadId}/pin
 
 # 쓰레드 생성하기
 > 🚨권한 검증🚨
