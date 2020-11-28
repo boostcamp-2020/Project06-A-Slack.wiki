@@ -2,7 +2,7 @@
 [프론트 설정](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [백엔드 설계](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%84%A4%EA%B3%84)  
 [JS 컨벤션 / ESLint / Prettier](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/JS-%EC%BB%A8%EB%B2%A4%EC%85%98---ESLint---Prettier)  
-[ESlint 학습 정리](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/ESlint-%EC%98%B5%EC%85%98%EB%93%A4-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
+[ESlint 학습 정리](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/ESlint-%EC%98%B5%EC%85%98%EB%93%A4-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)  
 [개발 관련 컨벤션 (자잘한 것들 기록)](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/%EA%B0%9C%EB%B0%9C-%EA%B4%80%EB%A0%A8-%EC%BB%A8%EB%B2%A4%EC%85%98-(%EC%9E%90%EC%9E%98%ED%95%9C%EA%B2%83%EB%93%A4-%EA%B8%B0%EB%A1%9D))
 
 ## 이슈 컨벤션
