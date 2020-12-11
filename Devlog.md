@@ -1,0 +1,1 @@
+[DB 더미데이터 쿼리](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/DB-%EB%8D%94%EB%AF%B8%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%BF%BC%EB%A6%AC%EB%AC%B8)
