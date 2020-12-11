@@ -46,7 +46,7 @@ INSERT INTO thread (user_id, channel_id, parent_id, content, url, is_edited, is_
 INSERT INTO thread (user_id, channel_id, parent_id, content, url, is_edited, is_pinned, emoji) VALUES (3, 2, null, 'thread content 15', 'url/test/', True, False, '[{"id": 1, "userList": [1,2]},{"id": 2, "userList": [1,2,3]},{"id": 3, "userList": [2,3]}]');
 ```
 
-##insert Channel
+## insert Channel
 ```sql=
 INSERT INTO channel (channel_type, is_public, owner_id, `name`, member_count) VALUES (1, 1, 1, '채널 이름1', 4);
 INSERT INTO channel (channel_type, is_public, owner_id, `name`, member_count) VALUES (2, 0, 2, '채널 이름2', 2);
@@ -54,7 +54,7 @@ INSERT INTO channel (channel_type, is_public, owner_id, `name`, member_count) VA
 INSERT INTO channel (channel_type, is_public, owner_id, `name`, member_count) VALUES (1, 1, 3, '채널 이름4', 2);
 ```
 
-##insert User
+## insert User
 ```sql=
 INSERT INTO user (email, pw, display_name) VALUES ('a@a', '$2b$10$.EJDgyR2jYOLtCgHRY5D9ewJoUCTGqQtkrZJoX04th6scZjZ/BE8C', 'my-display-name aaa');
 INSERT INTO user (email, pw, display_name) VALUES ('b@b', '$2b$10$.EJDgyR2jYOLtCgHRY5D9ewJoUCTGqQtkrZJoX04th6scZjZ/BE8C', 'my-display-b');
