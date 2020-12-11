@@ -28,4 +28,4 @@
 
 ## 🛠 **DevLog**
 
-* [DevLog]()
+* [DevLog](https://github.com/boostcamp-2020/Project06-A-Slack/wiki/DevLog)
